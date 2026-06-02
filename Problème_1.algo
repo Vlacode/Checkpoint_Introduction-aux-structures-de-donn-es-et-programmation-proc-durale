@@ -1,0 +1,42 @@
+ALGORITHM sum_items
+
+VAR
+    tab_1 : ARRAY_OF INTEGER[4]
+    tab_2 : ARRAY_OF INTEGER[5]
+
+    i, j : INTEGER
+    somme : INTEGER := 0
+    trouve : BOOLEAN
+
+BEGIN
+
+    //Parcours du premier tableau
+    FOR i FROM 0 TO 3 DO
+        trouve := FALSE
+
+        FOR j FROM 0 TO 4 DO
+            IF (tab_1[i] = tab_2[j]) THEN
+                trouve := TRUE
+            END_IF
+        END_FOR
+
+        IF (trouve = FALSE) THEN
+            somme := somme + tab_1[i]
+        END_IF
+    END_FOR
+
+    // Parcours du deuxième tableau
+    FOR i FROM 0 TO 4 DO
+        trouve := FALSE
+        FOR j FROM 0 TO 3 DO
+            IF (tab_2[i] = tab_1[j]) THEN
+                trouve := TRUE
+            END_IF
+        END_FOR
+
+        IF (trouve = FALSE) THEN
+            somme := somme + tab_2[i]
+        END_IF
+    END_FOR
+    WRITE(somme)
+END

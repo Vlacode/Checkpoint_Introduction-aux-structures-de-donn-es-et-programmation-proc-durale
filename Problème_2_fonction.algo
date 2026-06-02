@@ -1,0 +1,26 @@
+ALGORITHM dot_product
+FUNCTION dot_product(v1,v2,ps) : INTEGER;
+VAR
+    ps : INTEGER;
+    i : INTEGER;
+BEGIN
+    ps := 0
+    FOR i FROM 0 TO 1 STEP 1  DO
+        ps = ps + v1[i]*v2[i]
+    END_FOR
+    RETURN ps ;
+END
+VAR
+    v1 : ARRAY_OF INTEGER[2];
+    v2 : ARRAY_OF INTEGER[2];
+    prod_scal : INTEGER;
+BEGIN
+    v1 :={1,1};
+    v2 :={1,-1};
+    prod_scal := dot_product(v1,v2,ps);
+if IF (prod_scal = 0) THEN
+    WRITE("v1 et v2 sont orthogonaux.")
+ELSE
+    WRITE("v1 et v2 ne sont pas orthogonaux.")
+END_IF
+END
