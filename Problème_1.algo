@@ -1,5 +1,4 @@
 ALGORITHM sum_items
-
 VAR
     tab_1 : ARRAY_OF INTEGER[4]
     tab_2 : ARRAY_OF INTEGER[5]
@@ -7,9 +6,7 @@ VAR
     i, j : INTEGER
     somme : INTEGER := 0
     trouve : BOOLEAN
-
 BEGIN
-
     //Parcours du premier tableau
     FOR i FROM 0 TO 3 DO
         trouve := FALSE
@@ -24,7 +21,6 @@ BEGIN
             somme := somme + tab_1[i]
         END_IF
     END_FOR
-
     // Parcours du deuxième tableau
     FOR i FROM 0 TO 4 DO
         trouve := FALSE

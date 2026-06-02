@@ -1,4 +1,5 @@
 ALGORITHM dot_product
+//Fonction du produit scalaire
 FUNCTION dot_product(v1,v2,ps) : INTEGER;
 VAR
     ps : INTEGER;
@@ -17,6 +18,7 @@ VAR
 BEGIN
     v1 :={1,1};
     v2 :={1,-1};
+    //appel de la fonction
     prod_scal := dot_product(v1,v2,ps);
 if IF (prod_scal = 0) THEN
     WRITE("v1 et v2 sont orthogonaux.")
